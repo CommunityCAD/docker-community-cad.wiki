@@ -9,14 +9,7 @@ We Offer a All in one Manager Script for CommunityCAD!
 # Downloading the Manager
 
 ```
-mkdir community-cad
-
-cd community-cad
-
-curl -fsSL -o cc-manager.sh https://raw.githubusercontent.com/CommunityCAD/docker-community-cad/main/cc-manager.sh
-
-sudo chmod +x cc-manager.sh
-
+mkdir community-cad && cd community-cad && curl -fsSL -o cc-manager.sh https://raw.githubusercontent.com/CommunityCAD/docker-community-cad/main/cc-manager.sh && sudo chmod +x cc-manager.sh
 ```
 
 
