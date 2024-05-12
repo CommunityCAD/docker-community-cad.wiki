@@ -2,7 +2,7 @@ After you deploy the app, you will need to setup a reverse proxy.
 
 Please Check Below For Examples
 
-## Nginx
+# Nginx
 
 ```
 server {
@@ -49,19 +49,19 @@ server {
 }
 ```
 
-## Apache
+# Apache
 
 ```
 Coming Soon
 ```
 
-## Cloudflare Tunnels
+# Cloudflare Tunnels
 
-# Setting up Cloudflare Tunnels for Community CAD
+Setting up Cloudflare Tunnels for Community CAD
 
 This guide demonstrates the process of configuring Cloudflare Tunnels for your Community CAD instance. By leveraging Cloudflare Tunnels, you can associate a domain name with SSL certification to your Community CAD deployment.
 
-## Prerequisites
+### Prerequisites
 
 - A domain name managed through Cloudflare DNS
 - Community CAD Deploymemnt
