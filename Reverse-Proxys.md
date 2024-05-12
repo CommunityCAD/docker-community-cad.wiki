@@ -51,8 +51,54 @@ server {
 
 # Apache
 
+## Enable the Required Modules
+
 ```
-Coming Soon
+sudo a2enmod ssl
+sudo a2enmod headers
+sudo a2enmod proxy
+sudo a2enmod proxy_http
+sudo a2enmod proxy_balancer
+sudo a2enmod lbmethod_byrequests
+sudo a2enmod deflate
+```
+## Apache configuration file
+
+```
+<VirtualHost *:80>
+    ServerName communitycad.app
+    Redirect permanent / https://communitycad.app/
+</VirtualHost>
+
+<VirtualHost *:443>
+    ServerName communitycad.app
+
+
+    SSLEngine on
+    SSLCertificateFile /etc/apache2/ssl/communitycad.app/fullchain.cer
+    SSLCertificateKeyFile /etc/apache2/ssl/communitycad.app/private.key
+    SSLProtocol all -SSLv3 -TLSv1 -TLSv1.1
+    SSLCipherSuite ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256
+    SSLHonorCipherOrder on
+    SSLSessionCache shared:ssl_cache:10m
+    SSLSessionTimeout 10
+
+
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+
+    SetOutputFilter DEFLATE
+    AddOutputFilterByType DEFLATE text/plain text/css application/json application/javascript text/xml application/xml application/xml+rss text/javascript
+
+
+    ProxyPass / https://127.0.0.1:8000/
+    ProxyPassReverse / https://127.0.0.1:8000/
+    ProxyPreserveHost On
+    RequestHeader set X-Real-IP %{REMOTE_ADDR}s
+    RequestHeader set X-Forwarded-For %{PROXY_ADD_X_FORWARDED_FOR}s
+    RequestHeader set X-Forwarded-Proto https
+</VirtualHost>
 ```
 
 # Cloudflare Tunnels
