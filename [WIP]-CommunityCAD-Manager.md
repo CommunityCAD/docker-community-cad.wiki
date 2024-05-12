@@ -42,3 +42,23 @@ Select an option [2]:
 
 For the 1st time setup, type “1” as action input.
 Then follow the on screen instructions!
+
+Only thing else you need to do in configure the Discord OAuth URL
+
+# Discord Oauth URL
+
+1.  **Access Discord Developer Portal**:
+    
+    -   Go to [https://discord.com/developers/applications](https://discord.com/developers/applications) and log in with your Discord account.
+2.  **Select Your Application**:
+    
+    -   If you haven't created an application yet, click on "New Application" and follow the prompts to create one.
+    -   Otherwise, click on your existing application from the list.
+3.  **Navigate to OAuth2 Section**:
+    
+    -   Once inside your application dashboard, find and click on the "OAuth2" tab from the left sidebar menu.
+4.  **Configure Redirect URL**:
+    
+    -   Under the "Redirects" section, locate the "Redirects" input field.
+    -   Enter the redirect URL with your with `/login/discord/handle` at the end. Example: `https://communitycad.app/login/discord/handle`.
+5.  **Save Changes**:
