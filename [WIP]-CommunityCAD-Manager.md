@@ -15,7 +15,7 @@ cd community-cad
 
 curl -fsSL -o cc-manager.sh https://raw.githubusercontent.com/CommunityCAD/docker-community-cad/main/cc-manager.sh
 
-chmod +x cc-manager.sh
+sudo chmod +x cc-manager.sh
 
 ```
 
