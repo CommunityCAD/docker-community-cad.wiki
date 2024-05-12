@@ -1,8 +1,15 @@
-We Offer a All in one Manager Script for CommunityCAD!
+We Offer a All in one Manager Script for Community CAD!
+
+This Script Will Allow you to
+
+- Install All Requirements needed to Run Community CAD
+- Walk you through the setup process and help you install a reverse proxy.
+- Start/Stop/Restart or Update your Instance
+- Additional Options to Install a Reverse Proxy (if you did not during the setup), Update your system Packages, or reset your install
 
 # Prerequisite
 
--   OS with bash scripting enabled (Ubuntu, Linux AMI, macos). Windows systems Must Have [WSL Installed](https://linuxconfig.org/ubuntu-22-04-on-wsl-windows-subsystem-for-linux)
+-   OS with bash scripting enabled (Ubuntu, Linux AMI, MacOS). Windows systems Must Have [WSL Installed](https://linuxconfig.org/ubuntu-22-04-on-wsl-windows-subsystem-for-linux) _Notice: This Has been tested and Working on Debian and Ubuntu. Your millage may vary._
 -   User context used must have root access normally
 -   Use the terminal (or WSL) window to run all the future steps
 
