@@ -24,22 +24,27 @@ chmod +x cc-manager.sh
 
 Above steps will set you ready to install and start Plane services.
 
-Let’s get started by running the `sudo ./setup.sh` command.
+Let’s get started by running the command below!
+
+`sudo ./cc-manager.sh`
 
 This will prompt you with the below options.
 
 
 ```
-Select a Action you want to perform:
-   1) Install
-   2) Start
+--------------------------------------------
+  Community CAD Management Tool
+--------------------------------------------
+Select an action:
+   1) Install Community CAD
+   2) Start 
    3) Stop
    4) Restart
    5) Upgrade
-   6) Exit
+   6) Other
+   7) Exit
 
-Action [2]: 1
-
+Select an option [2]: 
 ```
 
 For the 1st time setup, type “1” as action input.
