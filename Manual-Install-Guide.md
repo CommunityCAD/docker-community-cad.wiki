@@ -1,5 +1,3 @@
-# Install Information 
-
 ### Cloning the Repository and Navigating into It
 
 1.  **Clone the Repository**: Open your terminal and run the following command to clone the repository:
