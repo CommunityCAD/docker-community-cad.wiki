@@ -42,3 +42,32 @@ cd docker-community-cad
     -   `DISCORD_BOT_TOKEN`: Set this to your Discord bot token.
         
 3.  **Save and Exit**: After making the changes, press `Ctrl + X`, then press `Y` to confirm, and then press `Enter` to save the changes.
+
+
+### Discord Oauth URL
+
+1.  **Access Discord Developer Portal**:
+    
+    -   Go to [https://discord.com/developers/applications](https://discord.com/developers/applications) and log in with your Discord account.
+2.  **Select Your Application**:
+    
+    -   If you haven't created an application yet, click on "New Application" and follow the prompts to create one.
+    -   Otherwise, click on your existing application from the list.
+3.  **Navigate to OAuth2 Section**:
+    
+    -   Once inside your application dashboard, find and click on the "OAuth2" tab from the left sidebar menu.
+4.  **Configure Redirect URL**:
+    
+    -   Under the "Redirects" section, locate the "Redirects" input field.
+    -   Enter the redirect URL with your with `/login/discord/handle` at the end. Example: `https://communitycad.app/login/discord/handle`.
+5.  **Save Changes**:
+    
+    -   After entering the redirect URL, make sure to scroll down to the bottom of the page and click the "Save Changes" button to apply your modifications
+
+### Docker Compose
+
+1.  **Build and Run Docker Containers**: Run the following command to build and start the Docker containers:
+
+```
+docker compose up -d
+```
