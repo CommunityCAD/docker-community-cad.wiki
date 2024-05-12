@@ -1,0 +1,1 @@
+We Offer a Manager Script for CommunityCAD!
