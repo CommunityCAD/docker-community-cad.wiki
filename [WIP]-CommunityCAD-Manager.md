@@ -9,13 +9,13 @@ We Offer a All in one Manager Script for CommunityCAD!
 # Downloading the Manager
 
 ```
-<span class="token function">mkdir community-cad</span> plane-selfhost
+mkdir community-cad
 
-<span class="token builtin class-name">cd</span> community-cad
+cd community-cad
 
-<span class="token function">curl</span> <span class="token parameter variable">-fsSL</span> <span class="token parameter variable">-o</span> cc-manager.sh https://raw.githubusercontent.com/CommunityCAD/docker-community-cad/main/cc-manager.sh
+curl -fsSL cc-manager.sh https://raw.githubusercontent.com/CommunityCAD/docker-community-cad/main/cc-manager.sh
 
-<span class="token function">chmod</span> +x setup.sh
+chmod +x cc-manager.sh
 
 ```
 
