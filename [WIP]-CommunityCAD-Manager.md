@@ -45,7 +45,7 @@ Then follow the on screen instructions!
 
 Only thing else you need to do in configure the Discord OAuth URL
 
-# Discord Oauth URL
+## Discord Oauth URL
 
 1.  **Access Discord Developer Portal**:
     
