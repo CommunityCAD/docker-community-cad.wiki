@@ -13,7 +13,7 @@ mkdir community-cad
 
 cd community-cad
 
-curl -fsSL cc-manager.sh https://raw.githubusercontent.com/CommunityCAD/docker-community-cad/main/cc-manager.sh
+curl -fsSL -o cc-manager.sh https://raw.githubusercontent.com/CommunityCAD/docker-community-cad/main/cc-manager.sh
 
 chmod +x cc-manager.sh
 
