@@ -1,5 +1,14 @@
 Welcome to the Community CAD Docker Guide!
 
+
+## Community CAD Manager
+
+Community CAD Manager is your one stop shop to install Community CAD!
+
+This script allows you to install and maintain Community CAD with ease!
+
+Feel free to check it out on the Commmunity CAD Manager Page, as well as checking on our system recomendations!
+
 ## Requirements
 
 All the items listed below are required to get the CAD up and running smoothly.
@@ -22,3 +31,11 @@ All the items listed below are required to get the CAD up and running smoothly.
 - [XAMPP (Apache) SSL Guide](https://www.youtube.com/watch?v=tngClv8Tmhk)
 
 For Specific Configuration, please refer to our [Reverse Proxy Section](https://github.com/CommunityCAD/docker-community-cad/wiki/Reverse-Proxys)
+
+## System Recomendations
+
+Our Recommendation would be to use any sort of Ubuntu or Debian Based VM.
+
+You can find them from a Varity of Providers Digital Ocean, Vultr, Advin Servers or maybe even your current host!
+
+You are also able to get a Free Oracle Cloud VPS! Here is a Guide that can help get you started! _[How to deploy a FREE Oracle Cloud VPS server](https://cleavr.io/cleavr-slice/how-to-deploy-free-oracle-cloud-vps)_
