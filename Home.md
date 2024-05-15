@@ -32,7 +32,7 @@ All the items listed below are required to get the CAD up and running smoothly.
 
 For Specific Configuration, please refer to our [Reverse Proxy Section](https://github.com/CommunityCAD/docker-community-cad/wiki/Reverse-Proxys)
 
-## System Recomendations
+## System Recommendations
 
 Our Recommendation would be to use any sort of Ubuntu or Debian Based VM.
 
