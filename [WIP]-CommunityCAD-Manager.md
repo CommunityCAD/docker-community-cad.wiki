@@ -18,7 +18,7 @@ Please read more about our system recommendations here!
 # Downloading the Manager
 
 ```
-mkdir community-cad && cd community-cad && curl -fsSL -o cc-manager.sh https://raw.githubusercontent.com/CommunityCAD/docker-community-cad/main/cc-manager.sh && sudo chmod +x cc-manager.sh
+sudo mkdir community-cad && cd community-cad && sudo curl -fsSL -o cc-manager.sh https://raw.githubusercontent.com/CommunityCAD/docker-community-cad/main/cc-manager.sh && sudo chmod +x cc-manager.sh
 ```
 
 
