@@ -13,7 +13,7 @@ This Script Will Allow you to
 -   User context used must have root access normally
 -   Use the terminal (or WSL) window to run all the future steps
 
-Please read more about our system recommendations here!
+Please read more about our [system recommendations here](https://github.com/CommunityCAD/docker-community-cad/wiki#system-recommendations)!
 
 # Downloading the Manager
 
