@@ -12,6 +12,7 @@ This Script Will Allow you to
 -   OS with bash scripting enabled (Ubuntu, Linux AMI, MacOS). Windows systems Must Have [WSL Installed](https://linuxconfig.org/ubuntu-22-04-on-wsl-windows-subsystem-for-linux) _Notice: This Has been tested and Working on Debian and Ubuntu. Your millage may vary._
 -   User context used must have root access normally
 -   Use the terminal (or WSL) window to run all the future steps
+-   [Optional] an A Record for your Domain pointed towards your VPS IP
 
 Please read more about our [system recommendations here](https://github.com/CommunityCAD/docker-community-cad/wiki#system-recommendations)!
 
